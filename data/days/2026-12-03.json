@@ -1,0 +1,104 @@
+{
+	"data_quality": "partial",
+	"date": "2026-12-03",
+	"eod_written": false,
+	"missing": [
+		"gift_nifty"
+	],
+	"premarket": {
+		"bias_intensity": null,
+		"bias_label": "Neutral",
+		"bias_score": 1,
+		"brent": {
+			"delta_pct": -1.8814078850015867,
+			"value": 92.83,
+			"vote": null
+		},
+		"conviction": "normal",
+		"dii_net_cash": {
+			"value": 2268.03,
+			"vote": 1
+		},
+		"dxy": {
+			"delta_pct": 1.1353332690267122,
+			"value": 104.847,
+			"vote": -1
+		},
+		"fii_net_cash": {
+			"value": 1288.4,
+			"vote": 1
+		},
+		"gift_nifty": {
+			"unavailable": true,
+			"vote": null
+		},
+		"india_vix": {
+			"delta": 0.31,
+			"value": 16.08,
+			"vote": null
+		},
+		"market_expectations": "Neutral bias expected as US futures rally offsets bond yield pressures. Domestic institutional flows remain supportive while currency and oil moves create headwinds. The VIX's uptick suggests slightly heightened near-term caution despite recent gains.",
+		"nasdaq_overnight": {
+			"delta_pct": 4.025830112153509,
+			"value": 24689.012,
+			"vote": 1
+		},
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday advances to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Shows fading momentum despite early strength, signaling potential caution."
+			},
+			{
+				"headline_reworded": "Benchmarks notch third consecutive session of gains amid declining volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained upward movement with calmer markets could attract more participation."
+			},
+			{
+				"headline_reworded": "Midday surge as fear gauge plunges most sharply in four years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Sharp drop in volatility metrics often precedes sustained bullish phases."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak with earnings season driving individual stocks",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Corporate results will dictate near-term sector rotations beyond broad market moves."
+			},
+			{
+				"headline_reworded": "Asian equities edge up with crude prices gaining ground",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms",
+				"timestamp": "2026-12-03T00:51:35+00:00",
+				"why_it_matters": "Regional strength and commodity moves may influence opening sentiment."
+			}
+		],
+		"prev_close_in_range": {
+			"value": "middle third",
+			"vote": 0
+		},
+		"sp500_overnight": {
+			"delta_pct": 2.7797180704587787,
+			"value": 7401.26,
+			"vote": 1
+		},
+		"us10y_yield": {
+			"delta": 0.1299999999999999,
+			"value": 5.06,
+			"vote": -1
+		},
+		"usdinr": {
+			"delta_pct": 0.5625749730394509,
+			"value": 92.97,
+			"vote": -1
+		}
+	},
+	"type": "trading-day"
+}
