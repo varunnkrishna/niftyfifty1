@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-03",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": 0.3724566115014152,
+			"value": 63275.7
+		},
+		"conclusion": "Indian equities edged higher for the third straight session, with the Nifty and Sensex posting modest gains while Bank Nifty outperformed. Markets initially rallied on plunging volatility but couldn't sustain the momentum, closing off highs. Attention turned to upcoming earnings reports and RBI policy decisions, with currency and bond markets showing restraint. Cryptocurrencies faced heavy selling pressure unrelated to traditional markets, while select midcaps and large caps displayed divergent performance trends.",
+		"news": [
+			{
+				"headline_reworded": "Markets give up early advances to close with slight upticks",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Investors gauged the market's inability to sustain higher levels despite initial optimism."
+			},
+			{
+				"headline_reworded": "Benchmark indices extend winning streak amid lower volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Continued gains signaled resilience as reduced volatility bolstered bullish sentiment."
+			},
+			{
+				"headline_reworded": "Midday surge follows sharp decline in market uncertainty gauge",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "A dramatic drop in the fear index fueled a broad-based rally during trading hours."
+			},
+			{
+				"headline_reworded": "Indices notch third consecutive rise as earnings reports loom",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Sustained upward movement set the stage for upcoming corporate performance disclosures."
+			},
+			{
+				"headline_reworded": "Seven stocks plunge to annual lows amid sustained declines",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
+				"timestamp": "2026-12-03T12:02:59+00:00",
+				"why_it_matters": "Highlighted weakening fundamentals in specific counters despite broader market strength."
+			},
+			{
+				"headline_reworded": "Rupee shows little movement ahead of central bank decision",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
+				"timestamp": "2026-12-03T10:42:57+00:00",
+				"why_it_matters": "Currency markets adopted wait-and-watch approach before monetary policy announcement."
+			},
+			{
+				"headline_reworded": "Tracking the RBI's interest rate evolution post-pandemic",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
+				"timestamp": "2026-12-03T09:47:49+00:00",
+				"why_it_matters": "Provided context for current policy stance amid shifting economic priorities."
+			},
+			{
+				"headline_reworded": "Digital currencies tumble after quantum computing warnings",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
+				"timestamp": "2026-12-03T09:24:35+00:00",
+				"why_it_matters": "Crypto markets reacted sharply to potential security vulnerabilities in blockchain tech."
+			},
+			{
+				"headline_reworded": "Sovereign bonds hold steady pre-policy announcement",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
+				"timestamp": "2026-12-03T07:38:43+00:00",
+				"why_it_matters": "Debt markets showed stability despite impending rate decision uncertainty."
+			},
+			{
+				"headline_reworded": "Select midcaps demonstrate five-year revenue consistency",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/slideshow/136404256.cms",
+				"timestamp": "2026-12-03T05:44:43+00:00",
+				"why_it_matters": "Spotlighted companies with sustainable growth trajectories in volatile segments."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": 0.16128276422255958,
+			"value": 25648.5
+		},
+		"sensex_close": {
+			"delta_pct": 0.033729601150766855,
+			"value": 83367.37
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
