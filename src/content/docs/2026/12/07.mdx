@@ -1,0 +1,109 @@
+---
+title: Nifty outlook — 07 Dec 2026
+description: Nifty outlook — 07 Dec 2026. Pre-market bias is Mildly Long.
+date: "2026-12-07"
+type: trading-day
+data_quality: partial
+missing:
+- gift_nifty
+eod_written: false
+premarket:
+  gift_nifty:
+    unavailable: true
+    vote: null
+  sp500_overnight:
+    value: 7297.07
+    delta_pct: -0.005755403570269679
+    vote: 0
+  nasdaq_overnight:
+    value: 24186.78
+    delta_pct: 0.23738577260199686
+    vote: 1
+  us10y_yield:
+    value: 5.08
+    delta: 0.009999999999999787
+    vote: 0
+  dxy:
+    value: 104.6
+    delta_pct: -0.22892025944296934
+    vote: 1
+  fii_net_cash:
+    value: -456.31
+    vote: 0
+  dii_net_cash:
+    value: 743.19
+    vote: 1
+  usdinr:
+    value: 92.715
+    delta_pct: 0.48304257212312457
+    vote: -1
+  prev_close_in_range:
+    value: top third
+    vote: 1
+  india_vix:
+    value: 14.96
+    delta: -0.1
+    vote: null
+  brent:
+    value: 91.91
+    delta_pct: -3.5875380258051
+    vote: null
+  bias_score: 3
+  bias_label: Long
+  bias_intensity: Mildly
+  conviction: normal
+  market_expectations: Markets show a long bias with mixed overnight cues as tech outperforms while yields and dollar weaken slightly. Domestic institutional buying offsets FII selling, with rupee depreciation and elevated crude prices creating headwinds. The previous close in the upper range suggests potential resistance, though declining volatility supports the bullish case. Earnings reports will likely drive stock-specific action amid normal conviction levels.
+  news:
+  - headline_reworded: Markets give up intraday gains to close slightly higher
+    why_it_matters: This indicates potential resistance levels as markets struggle to sustain upward momentum.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html
+    timestamp: "2024-04-23T10:16:31+00:00"
+  - headline_reworded: Benchmark indices notch third consecutive gain amid declining volatility
+    why_it_matters: Sustained gains with falling volatility suggest strengthening bullish sentiment.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html
+    timestamp: "2024-04-23T09:21:26+00:00"
+  - headline_reworded: Midday surge as volatility cools sharply, VIX sees historic drop
+    why_it_matters: Sharp decline in fear gauge signals improved risk appetite among investors.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html
+    timestamp: "2024-04-23T06:53:21+00:00"
+  - headline_reworded: Indices extend winning streak to third session with focus on earnings
+    why_it_matters: Continued momentum puts spotlight on corporate results to drive further moves.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html
+    timestamp: "2024-04-23T04:15:50+00:00"
+  - headline_reworded: Rupee strengthens against dollar alongside equity market gains
+    why_it_matters: Currency strength reflects positive risk sentiment and capital inflows.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms
+    timestamp: "2026-12-07T10:55:05+00:00"
+---
+
+import SignalTable from '../../../../components/SignalTable.astro';
+import NewsList from '../../../../components/NewsList.astro';
+import Eyebrow from '../../../../components/Eyebrow.astro';
+import AwaitingEod from '../../../../components/AwaitingEod.astro';
+import StructuredData from '../../../../components/StructuredData.astro';
+import PrevNextLinks from '../../../../components/PrevNextLinks.astro';
+
+<StructuredData frontmatter={frontmatter} />
+
+<Eyebrow text="PRE-MARKET · 08:40 IST" />
+
+## Pre-Market
+
+### Markets Data
+
+<p class="setup-copy">{frontmatter.premarket.market_expectations}</p>
+
+<SignalTable premarket={frontmatter.premarket} />
+
+### News
+
+<NewsList items={frontmatter.premarket.news} label="Pre-Market News" />
+
+<AwaitingEod expected="~16:15 IST" />
+
+<PrevNextLinks date={frontmatter.date} />
