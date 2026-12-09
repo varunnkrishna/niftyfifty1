@@ -1,0 +1,104 @@
+{
+	"data_quality": "partial",
+	"date": "2026-12-09",
+	"eod_written": false,
+	"missing": [
+		"gift_nifty"
+	],
+	"premarket": {
+		"bias_intensity": null,
+		"bias_label": "Neutral",
+		"bias_score": 0,
+		"brent": {
+			"delta_pct": -3.0121139364836744,
+			"value": 88.87,
+			"vote": null
+		},
+		"conviction": "normal",
+		"dii_net_cash": {
+			"value": -654.44,
+			"vote": -1
+		},
+		"dxy": {
+			"delta_pct": -0.3060057197330907,
+			"value": 104.579,
+			"vote": 1
+		},
+		"fii_net_cash": {
+			"value": 3412.23,
+			"vote": 1
+		},
+		"gift_nifty": {
+			"unavailable": true,
+			"vote": null
+		},
+		"india_vix": {
+			"delta": 0.01,
+			"value": 14.44,
+			"vote": null
+		},
+		"market_expectations": "Neutral opening expected with mixed global cues as US futures decline while dollar weakens. Domestic institutional selling contrasts with foreign inflows, and easing crude prices may support rupee stability. The VIX remains subdued, suggesting limited near-term volatility despite overnight weakness in tech-heavy indices. Focus stays on stock-specific moves driven by ongoing earnings season.",
+		"nasdaq_overnight": {
+			"delta_pct": -2.5725211338972174,
+			"value": 24053.88,
+			"vote": -1
+		},
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday gains to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Shows fading momentum despite positive sentiment earlier in the session."
+			},
+			{
+				"headline_reworded": "Benchmark indices notch third consecutive day of gains amid declining volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained upward movement with calmer markets could attract more buyers."
+			},
+			{
+				"headline_reworded": "Midday surge as volatility plunges most sharply in four years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Sharp drop in fear gauge historically precedes extended bullish phases."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak to third session with focus on earnings",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Corporate results will drive individual stocks despite broad market strength."
+			},
+			{
+				"headline_reworded": "Government plans SAIL stake sale potentially worth $462 million via OFS",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms",
+				"timestamp": "2026-12-09T14:42:13+00:00",
+				"why_it_matters": "Large stake sales can impact sector liquidity and investor sentiment."
+			}
+		],
+		"prev_close_in_range": {
+			"value": "middle third",
+			"vote": 0
+		},
+		"sp500_overnight": {
+			"delta_pct": -1.9475062354247834,
+			"value": 7257.12,
+			"vote": -1
+		},
+		"us10y_yield": {
+			"delta": 0.0,
+			"value": 5.01,
+			"vote": 0
+		},
+		"usdinr": {
+			"delta_pct": -0.6010588702158006,
+			"value": 92.427,
+			"vote": 1
+		}
+	},
+	"type": "trading-day"
+}
