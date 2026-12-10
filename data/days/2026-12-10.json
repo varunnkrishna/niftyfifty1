@@ -1,0 +1,104 @@
+{
+	"data_quality": "partial",
+	"date": "2026-12-10",
+	"eod_written": false,
+	"missing": [
+		"gift_nifty"
+	],
+	"premarket": {
+		"bias_intensity": "Mildly",
+		"bias_label": "Short",
+		"bias_score": -3,
+		"brent": {
+			"delta_pct": 0.1779953276226461,
+			"value": 90.05,
+			"vote": null
+		},
+		"conviction": "normal",
+		"dii_net_cash": {
+			"value": 3944.39,
+			"vote": 1
+		},
+		"dxy": {
+			"delta_pct": 0.6918960244648353,
+			"value": 105.364,
+			"vote": -1
+		},
+		"fii_net_cash": {
+			"value": 4985.56,
+			"vote": 1
+		},
+		"gift_nifty": {
+			"unavailable": true,
+			"vote": null
+		},
+		"india_vix": {
+			"delta": 0.07,
+			"value": 14.52,
+			"vote": null
+		},
+		"market_expectations": "Markets face bearish pressure today with US futures sharply lower and the dollar strengthening. Domestic institutional flows remain positive but global risk-off sentiment dominates, with rising Treasury yields and oil prices adding to concerns. The rupee's weakness against the dollar and yesterday's close in the bottom third of its range suggest continued downside bias. While local institutions are net buyers, the overall setup favors caution with a short bias.",
+		"nasdaq_overnight": {
+			"delta_pct": -4.7889518516515235,
+			"value": 23586.652,
+			"vote": -1
+		},
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday gains to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This reflects ongoing volatility and lack of strong follow-through buying despite recent gains."
+			},
+			{
+				"headline_reworded": "Benchmark indices notch third straight session of gains amid declining volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained buying interest and calmer markets could support continued upward momentum."
+			},
+			{
+				"headline_reworded": "Markets rally as volatility plunges most sharply in four years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "A sharp drop in fear gauge may encourage more risk-taking by traders."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak to third day with focus on earnings reports",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Corporate results will drive individual stock moves amid broader market strength."
+			},
+			{
+				"headline_reworded": "Tata Sons commits to listing timeline following regulatory approval",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms",
+				"timestamp": "2026-12-10T16:02:56+00:00",
+				"why_it_matters": "This provides clarity on a major upcoming IPO that will impact market liquidity."
+			}
+		],
+		"prev_close_in_range": {
+			"value": "bottom third",
+			"vote": -1
+		},
+		"sp500_overnight": {
+			"delta_pct": -3.9981204378083586,
+			"value": 7109.88,
+			"vote": -1
+		},
+		"us10y_yield": {
+			"delta": 0.0,
+			"value": 5.01,
+			"vote": 0
+		},
+		"usdinr": {
+			"delta_pct": 0.44119241192411546,
+			"value": 92.657,
+			"vote": -1
+		}
+	},
+	"type": "trading-day"
+}
