@@ -1,0 +1,104 @@
+{
+	"data_quality": "partial",
+	"date": "2026-12-14",
+	"eod_written": false,
+	"missing": [
+		"gift_nifty"
+	],
+	"premarket": {
+		"bias_intensity": null,
+		"bias_label": "Neutral",
+		"bias_score": 0,
+		"brent": {
+			"delta_pct": -4.9944258639910855,
+			"value": 85.22,
+			"vote": null
+		},
+		"conviction": "normal",
+		"dii_net_cash": {
+			"value": 812.33,
+			"vote": 1
+		},
+		"dxy": {
+			"delta_pct": 1.1973244147157192,
+			"value": 105.903,
+			"vote": -1
+		},
+		"fii_net_cash": {
+			"value": 1741.99,
+			"vote": 1
+		},
+		"gift_nifty": {
+			"unavailable": true,
+			"vote": null
+		},
+		"india_vix": {
+			"delta": 0.12,
+			"value": 14.97,
+			"vote": null
+		},
+		"market_expectations": "Neutral opening expected with mixed global cues as US futures decline sharply while domestic institutional flows remain positive. The dollar's strength and oil's plunge create counterbalancing forces, with bond yields stable and rupee appreciation providing some relief. Previous close levels suggest neither overbought nor oversold conditions heading into the session.",
+		"nasdaq_overnight": {
+			"delta_pct": -1.6679020097338897,
+			"value": 23428.645,
+			"vote": -1
+		},
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday gains to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Shows fading momentum despite early strength, signaling cautious trading."
+			},
+			{
+				"headline_reworded": "Benchmarks notch third straight session of gains as volatility recedes",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained uptrend with calmer markets could attract more buyers."
+			},
+			{
+				"headline_reworded": "Midday surge fueled by sharp drop in fear gauge",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Steep VIX decline suggests improved risk appetite during the session."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak amid focus on earnings reports",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Corporate results will drive individual stocks despite broad market strength."
+			},
+			{
+				"headline_reworded": "Analysts raise Anthropic price targets post-IPO",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
+				"timestamp": "2026-12-14T15:37:55+00:00",
+				"why_it_matters": "Irrelevant to today's Indian market (future-dated and unrelated to current setup)."
+			}
+		],
+		"prev_close_in_range": {
+			"value": "middle third",
+			"vote": 0
+		},
+		"sp500_overnight": {
+			"delta_pct": -2.886242236110842,
+			"value": 7014.08,
+			"vote": -1
+		},
+		"us10y_yield": {
+			"delta": 0.009999999999999787,
+			"value": 4.93,
+			"vote": 0
+		},
+		"usdinr": {
+			"delta_pct": -0.6225782482612929,
+			"value": 92.15,
+			"vote": 1
+		}
+	},
+	"type": "trading-day"
+}
