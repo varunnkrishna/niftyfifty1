@@ -1,0 +1,109 @@
+---
+title: Nifty outlook — 16 Dec 2026
+description: Nifty outlook — 16 Dec 2026. Pre-market bias is Neutral.
+date: "2026-12-16"
+type: trading-day
+data_quality: partial
+missing:
+- gift_nifty
+eod_written: false
+premarket:
+  gift_nifty:
+    unavailable: true
+    vote: null
+  sp500_overnight:
+    value: 6893.46
+    delta_pct: -5.010555209533309
+    vote: -1
+  nasdaq_overnight:
+    value: 23106.428
+    delta_pct: -3.8278439580939265
+    vote: -1
+  us10y_yield:
+    value: 4.86
+    delta: -0.019999999999999574
+    vote: 0
+  dxy:
+    value: 105.825
+    delta_pct: 0.14668306993470345
+    vote: 0
+  fii_net_cash:
+    value: 1068.2
+    vote: 1
+  dii_net_cash:
+    value: -2475.95
+    vote: -1
+  usdinr:
+    value: 91.98
+    delta_pct: -0.607614031637417
+    vote: 1
+  prev_close_in_range:
+    value: middle third
+    vote: 0
+  india_vix:
+    value: 14.25
+    delta: -0.72
+    vote: null
+  brent:
+    value: 81.96
+    delta_pct: -9.115103127079188
+    vote: null
+  bias_score: -1
+  bias_label: Neutral
+  bias_intensity: null
+  conviction: normal
+  market_expectations: Neutral bias prevails with mixed global cues as US futures decline sharply while India's volatility eases. Foreign investors turned net buyers but domestic institutions sold heavily, creating opposing flows. The rupee strengthened against a flat dollar, and oil's steep drop may support importers. With the previous close in the middle range and normal conviction, expect rangebound trading with stock-specific action driven by earnings.
+  news:
+  - headline_reworded: Markets relinquish early gains to close slightly higher
+    why_it_matters: Shows fading intraday momentum despite positive closes, signaling potential fragility in the rally.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html
+    timestamp: "2024-04-23T10:16:31+00:00"
+  - headline_reworded: Benchmarks notch third straight advance as declining volatility favors bulls
+    why_it_matters: Sustained uptrend with calmer markets could encourage further buying interest.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html
+    timestamp: "2024-04-23T09:21:26+00:00"
+  - headline_reworded: Midday surge fueled by sharpest volatility drop in four years
+    why_it_matters: Plummeting fear gauge historically precedes extended bullish phases when confirmed by price action.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html
+    timestamp: "2024-04-23T06:53:21+00:00"
+  - headline_reworded: Indices extend winning streak amid focus on earnings reports
+    why_it_matters: Corporate results will drive individual stock moves as broader indices show resilience.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html
+    timestamp: "2024-04-23T04:15:50+00:00"
+  - headline_reworded: Major banks lower S&P 500 forecasts citing AI risks and Fed policy concerns
+    why_it_matters: Institutional downgrades may pressure US market sentiment with spillover effects globally.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms
+    timestamp: "2026-12-15T17:37:25+00:00"
+---
+
+import SignalTable from '../../../../components/SignalTable.astro';
+import NewsList from '../../../../components/NewsList.astro';
+import Eyebrow from '../../../../components/Eyebrow.astro';
+import AwaitingEod from '../../../../components/AwaitingEod.astro';
+import StructuredData from '../../../../components/StructuredData.astro';
+import PrevNextLinks from '../../../../components/PrevNextLinks.astro';
+
+<StructuredData frontmatter={frontmatter} />
+
+<Eyebrow text="PRE-MARKET · 08:40 IST" />
+
+## Pre-Market
+
+### Markets Data
+
+<p class="setup-copy">{frontmatter.premarket.market_expectations}</p>
+
+<SignalTable premarket={frontmatter.premarket} />
+
+### News
+
+<NewsList items={frontmatter.premarket.news} label="Pre-Market News" />
+
+<AwaitingEod expected="~16:15 IST" />
+
+<PrevNextLinks date={frontmatter.date} />
