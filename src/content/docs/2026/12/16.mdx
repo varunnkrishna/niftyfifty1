@@ -1,12 +1,12 @@
 ---
-title: Nifty outlook — 16 Dec 2026
-description: Nifty outlook — 16 Dec 2026. Pre-market bias is Neutral.
+title: Nifty & Sensex — 16 Dec 2026
+description: How markets closed — 16 Dec 2026. Nifty +0.27%, bias was Neutral.
 date: "2026-12-16"
 type: trading-day
 data_quality: partial
 missing:
 - gift_nifty
-eod_written: false
+eod_written: true
 premarket:
   gift_nifty:
     unavailable: true
@@ -79,12 +79,77 @@ premarket:
     source_name: ET Markets
     source_url: https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms
     timestamp: "2026-12-15T17:37:25+00:00"
+eod:
+  nifty_close:
+    value: 25789.6
+    delta_pct: 0.27275077810761045
+  sensex_close:
+    value: 83917.86
+    delta_pct: 0.09314195399152038
+  banknifty_close:
+    value: 63454.25
+    delta_pct: -0.6502316048884059
+  advance_decline: null
+  sector_leaders: []
+  sector_laggards: []
+  conclusion: Indian equities edged higher despite relinquishing stronger intraday gains, with the Nifty and Sensex extending their winning streak while the banking sector underperformed. The session saw reduced volatility supporting bullish sentiment, though attention turned to upcoming earnings reports for directional cues. While benchmarks recorded modest advances, select stocks showed technical weakness by falling below key averages, and precious metals declined on shifting rate expectations.
+  news:
+  - headline_reworded: Markets surrender early advances to close slightly higher
+    why_it_matters: Highlighted the session's inability to sustain intraday momentum despite positive closes.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html
+    timestamp: "2024-04-23T10:16:31+00:00"
+  - headline_reworded: Benchmarks notch third consecutive session of gains amid declining volatility
+    why_it_matters: Confirmed a sustained bullish trend supported by stabilizing market conditions.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html
+    timestamp: "2024-04-23T09:21:26+00:00"
+  - headline_reworded: Midday surge fueled by sharp drop in market fear gauge
+    why_it_matters: Showed how plunging volatility triggered a broad-based rally during trading hours.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html
+    timestamp: "2024-04-23T06:53:21+00:00"
+  - headline_reworded: Indices extend winning streak as earnings reports loom
+    why_it_matters: Set expectations for stock-specific movements ahead of quarterly results season.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html
+    timestamp: "2024-04-23T04:15:50+00:00"
+  - headline_reworded: Analyst outlines potential triggers for Nifty's next major uptrend
+    why_it_matters: Provided long-term perspective beyond the day's trading activity.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms
+    timestamp: "2026-12-16T04:03:57+00:00"
+  - headline_reworded: Five stocks dip below volume-weighted average price levels
+    why_it_matters: Identified specific securities showing weakening intraday demand.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms
+    timestamp: "2026-12-16T03:58:18+00:00"
+  - headline_reworded: Half-dozen stocks exhibit strengthening momentum indicators
+    why_it_matters: Spotlighted equities gaining technical strength amid mixed market action.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms
+    timestamp: "2026-12-16T03:51:39+00:00"
+  - headline_reworded: Precious metals decline on heightened Fed rate expectations
+    why_it_matters: Reflected macroeconomic influences affecting alternative asset classes.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms
+    timestamp: "2026-12-16T03:42:00+00:00"
+  - headline_reworded: Several stocks breach long-term moving average support
+    why_it_matters: Flagged securities potentially entering sustained downtrends.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-8-stocks-closed-below-their-200-dmas/slideshow/136776402.cms
+    timestamp: "2026-12-16T02:59:17+00:00"
+  - headline_reworded: Chipmaker suffers steep decline amid executive scrutiny
+    why_it_matters: Demonstrated how corporate governance concerns can drive dramatic selloffs.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms
+    timestamp: "2026-12-16T02:51:37+00:00"
 ---
 
 import SignalTable from '../../../../components/SignalTable.astro';
 import NewsList from '../../../../components/NewsList.astro';
 import Eyebrow from '../../../../components/Eyebrow.astro';
-import AwaitingEod from '../../../../components/AwaitingEod.astro';
+import CloseTable from '../../../../components/CloseTable.astro';
 import StructuredData from '../../../../components/StructuredData.astro';
 import PrevNextLinks from '../../../../components/PrevNextLinks.astro';
 
@@ -104,6 +169,27 @@ import PrevNextLinks from '../../../../components/PrevNextLinks.astro';
 
 <NewsList items={frontmatter.premarket.news} label="Pre-Market News" />
 
-<AwaitingEod expected="~16:15 IST" />
+<hr class="section-divider" />
+
+<Eyebrow text="EOD · 16:20 IST" />
+
+## EOD
+
+### Close
+
+<p class="eod-conclusion">{frontmatter.eod.conclusion}</p>
+
+<CloseTable
+	nifty_close={frontmatter.eod.nifty_close}
+	sensex_close={frontmatter.eod.sensex_close}
+	banknifty_close={frontmatter.eod.banknifty_close}
+	advance_decline={frontmatter.eod.advance_decline}
+	sector_leaders={frontmatter.eod.sector_leaders}
+	sector_laggards={frontmatter.eod.sector_laggards}
+/>
+
+### News
+
+<NewsList items={frontmatter.eod.news} label="EOD News" />
 
 <PrevNextLinks date={frontmatter.date} />

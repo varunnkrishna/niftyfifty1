@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-16",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": -0.6502316048884059,
+			"value": 63454.25
+		},
+		"conclusion": "Indian equities edged higher despite relinquishing stronger intraday gains, with the Nifty and Sensex extending their winning streak while the banking sector underperformed. The session saw reduced volatility supporting bullish sentiment, though attention turned to upcoming earnings reports for directional cues. While benchmarks recorded modest advances, select stocks showed technical weakness by falling below key averages, and precious metals declined on shifting rate expectations.",
+		"news": [
+			{
+				"headline_reworded": "Markets surrender early advances to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Highlighted the session's inability to sustain intraday momentum despite positive closes."
+			},
+			{
+				"headline_reworded": "Benchmarks notch third consecutive session of gains amid declining volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Confirmed a sustained bullish trend supported by stabilizing market conditions."
+			},
+			{
+				"headline_reworded": "Midday surge fueled by sharp drop in market fear gauge",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Showed how plunging volatility triggered a broad-based rally during trading hours."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak as earnings reports loom",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Set expectations for stock-specific movements ahead of quarterly results season."
+			},
+			{
+				"headline_reworded": "Analyst outlines potential triggers for Nifty's next major uptrend",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/niftys-next-bull-run-icici-direct-flags-key-signals-for-2027/slideshow/136777331.cms",
+				"timestamp": "2026-12-16T04:03:57+00:00",
+				"why_it_matters": "Provided long-term perspective beyond the day's trading activity."
+			},
+			{
+				"headline_reworded": "Five stocks dip below volume-weighted average price levels",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
+				"timestamp": "2026-12-16T03:58:18+00:00",
+				"why_it_matters": "Identified specific securities showing weakening intraday demand."
+			},
+			{
+				"headline_reworded": "Half-dozen stocks exhibit strengthening momentum indicators",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/jubilant-foodworks-among-6-stocks-showing-rsi-trending-up/slideshow/136777102.cms",
+				"timestamp": "2026-12-16T03:51:39+00:00",
+				"why_it_matters": "Spotlighted equities gaining technical strength amid mixed market action."
+			},
+			{
+				"headline_reworded": "Precious metals decline on heightened Fed rate expectations",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
+				"timestamp": "2026-12-16T03:42:00+00:00",
+				"why_it_matters": "Reflected macroeconomic influences affecting alternative asset classes."
+			},
+			{
+				"headline_reworded": "Several stocks breach long-term moving average support",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-8-stocks-closed-below-their-200-dmas/slideshow/136776402.cms",
+				"timestamp": "2026-12-16T02:59:17+00:00",
+				"why_it_matters": "Flagged securities potentially entering sustained downtrends."
+			},
+			{
+				"headline_reworded": "Chipmaker suffers steep decline amid executive scrutiny",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-plunges-50-from-high-as-huang-scrutiny-lingers-over-firm/articleshow/136775999.cms",
+				"timestamp": "2026-12-16T02:51:37+00:00",
+				"why_it_matters": "Demonstrated how corporate governance concerns can drive dramatic selloffs."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": 0.27275077810761045,
+			"value": 25789.6
+		},
+		"sensex_close": {
+			"delta_pct": 0.09314195399152038,
+			"value": 83917.86
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
