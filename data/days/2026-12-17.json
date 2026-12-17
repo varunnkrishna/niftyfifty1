@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-17",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": -1.5075232871025182,
+			"value": 63579.75
+		},
+		"conclusion": "Indian equities closed lower after failing to hold early gains, with the Nifty and Sensex both declining over 1%. While midday saw reduced volatility spark a brief rally, banking stocks underperformed amid global central bank actions. The session reflected caution ahead of earnings season despite some stock-specific optimism, with energy and tech sectors reacting to international developments.",
+		"news": [
+			{
+				"headline_reworded": "Markets relinquish early advances to close slightly up",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This reflected the session's volatility and inability to sustain upward momentum."
+			},
+			{
+				"headline_reworded": "Benchmark indices notch third consecutive day of gains amid declining volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "The extended rally signaled potential resilience despite broader economic concerns."
+			},
+			{
+				"headline_reworded": "Midday surge as volatility index plunges most sharply in four years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "The dramatic drop in volatility fueled a temporary broad-market upswing."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak ahead of earnings season",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Investors positioned for upcoming corporate results that could drive individual stocks."
+			},
+			{
+				"headline_reworded": "ECB implements quarter-point hike targeting war-driven inflation",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
+				"timestamp": "2026-12-17T15:48:47+00:00",
+				"why_it_matters": "Global central bank actions influenced currency and commodity markets."
+			},
+			{
+				"headline_reworded": "Brokerages issue bullish calls on Shalimar Paints",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms",
+				"timestamp": "2026-12-17T15:38:11+00:00",
+				"why_it_matters": "Analyst optimism drove interest in specific mid-cap stocks."
+			},
+			{
+				"headline_reworded": "Aavishkaar fund settles regulatory case with Sebi payment",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
+				"timestamp": "2026-12-17T15:33:25+00:00",
+				"why_it_matters": "The resolution removed an overhang for the micro-cap investment sector."
+			},
+			{
+				"headline_reworded": "US markets rally on semiconductor stock strength",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms",
+				"timestamp": "2026-12-17T14:39:21+00:00",
+				"why_it_matters": "Global tech sentiment provided indirect support to Indian IT counters."
+			},
+			{
+				"headline_reworded": "Oil jumps 3% as Middle East tensions threaten shipments",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
+				"timestamp": "2026-12-17T13:06:35+00:00",
+				"why_it_matters": "Energy price swings impacted inflation-sensitive sectors globally."
+			},
+			{
+				"headline_reworded": "India-EU trade pact analysis highlights key economic benefits",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms",
+				"timestamp": "2026-12-17T13:05:08+00:00",
+				"why_it_matters": "Long-term export opportunities emerged for auto and pharma sectors."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": -1.0089962888379636,
+			"value": 25660.25
+		},
+		"sensex_close": {
+			"delta_pct": -1.2738934810027598,
+			"value": 83527.41
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
