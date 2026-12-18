@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-18",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": -0.7486219098283752,
+			"value": 63909.6
+		},
+		"conclusion": "Indian equities closed lower after failing to hold early gains, with major indices declining nearly 1%. The session saw volatility ease significantly, briefly supporting prices before late selling emerged. While some stocks extended rallies to new highs, broader caution prevailed amid earnings season positioning and global cues. Real estate announcements and regulatory changes generated sector-specific interest without altering the overall downward trajectory.",
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday gains to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This reflects the market's inability to sustain early momentum, indicating underlying caution among investors."
+			},
+			{
+				"headline_reworded": "Benchmark indices extend winning streak to three sessions amid lower volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Continued gains suggest improving investor sentiment, supported by reduced market uncertainty."
+			},
+			{
+				"headline_reworded": "Midday surge as volatility index records sharpest decline in four years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "The significant drop in volatility fueled a temporary rally, highlighting its impact on short-term trading."
+			},
+			{
+				"headline_reworded": "Indices notch third consecutive gain as earnings season drives stock moves",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Ongoing corporate results are creating selective opportunities, keeping traders engaged despite broader trends."
+			},
+			{
+				"headline_reworded": "Aditya Birla and Shipra Group announce major Noida residential venture",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/aditya-birla-real-estate-partners-with-shipra-group-to-build-rs-5300-cr-housing-project-in-noida/articleshow/136856268.cms",
+				"timestamp": "2026-12-18T15:02:20+00:00",
+				"why_it_matters": "Large-scale real estate developments can influence related sector stocks and regional economic activity."
+			},
+			{
+				"headline_reworded": "Sebi mandates pre-approval for celebrity financial endorsements",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/celebrity-endorsements-in-financial-ads-to-require-prior-approval-under-sebis-common-code/articleshow/136855407.cms",
+				"timestamp": "2026-12-18T14:26:55+00:00",
+				"why_it_matters": "New advertising rules may affect marketing strategies for financial products and investor education campaigns."
+			},
+			{
+				"headline_reworded": "Jain Group outlines Bengal investment plan across realty and hospitality",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/jain-group-plans-rs-900cr-investment-in-real-estate-hospitality-in-bengal-over-four-years/articleshow/136855316.cms",
+				"timestamp": "2026-12-18T14:24:10+00:00",
+				"why_it_matters": "Major capital commitments signal confidence in regional growth prospects within these industries."
+			},
+			{
+				"headline_reworded": "US markets advance modestly following strong weekly performance",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500-nvidia-micron-amd-chip-ai-triple-witching-options-expiry-china-export-brent-crude-oil-prices-december-18-2026/liveblog/136853552.cms",
+				"timestamp": "2026-12-18T13:09:10+00:00",
+				"why_it_matters": "Global sentiment often influences domestic trading, especially when major indices approach key levels."
+			},
+			{
+				"headline_reworded": "Indian bond market stalls as rising oil prices dampen enthusiasm",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-week-flat-as-oil-spike-spooks-bulls/articleshow/136852851.cms",
+				"timestamp": "2026-12-18T12:51:28+00:00",
+				"why_it_matters": "Commodity-driven inflation concerns are weighing on fixed income securities despite other positive factors."
+			},
+			{
+				"headline_reworded": "Sun Pharma leads handful of stocks reaching annual peaks",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sun-pharma-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-16-in-a-month/slideshow/136852405.cms",
+				"timestamp": "2026-12-18T12:27:50+00:00",
+				"why_it_matters": "Sustained breakouts demonstrate strong momentum in select counters despite mixed broader market conditions."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": -0.7826388754989134,
+			"value": 25728.55
+		},
+		"sensex_close": {
+			"delta_pct": -0.8160865127587852,
+			"value": 83912.12
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
