@@ -1,0 +1,110 @@
+---
+title: Nifty outlook — 21 Dec 2026
+description: Nifty outlook — 21 Dec 2026. Pre-market bias is Neutral.
+date: "2026-12-21"
+type: trading-day
+data_quality: partial
+missing:
+- dii_net_cash
+- fii_net_cash
+- gift_nifty
+eod_written: false
+premarket:
+  gift_nifty:
+    unavailable: true
+    vote: null
+  sp500_overnight:
+    value: 7301.33
+    delta_pct: 3.32796974881725
+    vote: 1
+  nasdaq_overnight:
+    value: 24888.18
+    delta_pct: 5.512218945597675
+    vote: 1
+  us10y_yield:
+    value: 4.99
+    delta: 0.08999999999999986
+    vote: -1
+  dxy:
+    value: 106.268
+    delta_pct: -0.33014443819171246
+    vote: 1
+  fii_net_cash:
+    unavailable: true
+    vote: null
+  dii_net_cash:
+    unavailable: true
+    vote: null
+  usdinr:
+    value: 92.4325
+    delta_pct: 0.2707660531400085
+    vote: -1
+  prev_close_in_range:
+    value: bottom third
+    vote: -1
+  india_vix:
+    value: 13.63
+    vote: null
+  brent:
+    value: 87.55
+    delta_pct: 1.5896959851473547
+    vote: null
+  bias_score: 0
+  bias_label: Neutral
+  bias_intensity: null
+  conviction: normal
+  market_expectations: Neutral bias expected as mixed global cues offset domestic gains. US futures show strength while Treasury yields rise and the dollar weakens slightly. Crude's advance and rupee depreciation may pressure local equities. Previous session's lower-range close suggests residual caution despite recent upmoves.
+  news:
+  - headline_reworded: Markets surrender early advances to close with minor gains
+    why_it_matters: Shows fading momentum despite initial strength, signaling cautious trading sentiment.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html
+    timestamp: "2024-04-23T10:16:31+00:00"
+  - headline_reworded: Benchmark indices notch third consecutive session of advances
+    why_it_matters: Sustained upward movement suggests building bullish momentum in the market.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html
+    timestamp: "2024-04-23T09:21:26+00:00"
+  - headline_reworded: Midday surge as fear gauge plummets most since 2020
+    why_it_matters: Sharp drop in volatility indicators may encourage more risk-taking by traders.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html
+    timestamp: "2024-04-23T06:53:21+00:00"
+  - headline_reworded: Indices extend winning streak ahead of earnings season
+    why_it_matters: Continued gains set stage for potential stock-specific moves based on upcoming results.
+    source_name: Moneycontrol
+    source_url: https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html
+    timestamp: "2024-04-23T04:15:50+00:00"
+  - headline_reworded: Jefferies highlights long-term portfolio candidates including major banks
+    why_it_matters: Institutional picks may influence investor positioning in key financial stocks.
+    source_name: ET Markets
+    source_url: https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms
+    timestamp: "2026-12-21T07:24:37+00:00"
+---
+
+import SignalTable from '../../../../components/SignalTable.astro';
+import NewsList from '../../../../components/NewsList.astro';
+import Eyebrow from '../../../../components/Eyebrow.astro';
+import AwaitingEod from '../../../../components/AwaitingEod.astro';
+import StructuredData from '../../../../components/StructuredData.astro';
+import PrevNextLinks from '../../../../components/PrevNextLinks.astro';
+
+<StructuredData frontmatter={frontmatter} />
+
+<Eyebrow text="PRE-MARKET · 08:40 IST" />
+
+## Pre-Market
+
+### Markets Data
+
+<p class="setup-copy">{frontmatter.premarket.market_expectations}</p>
+
+<SignalTable premarket={frontmatter.premarket} />
+
+### News
+
+<NewsList items={frontmatter.premarket.news} label="Pre-Market News" />
+
+<AwaitingEod expected="~16:15 IST" />
+
+<PrevNextLinks date={frontmatter.date} />
