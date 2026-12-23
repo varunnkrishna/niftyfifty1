@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-23",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": -0.9267887967473921,
+			"value": 62990.5
+		},
+		"conclusion": "Markets ended the session with slight declines across major indices, reflecting ongoing volatility and a struggle to maintain gains. Despite early optimism, benchmarks failed to hold their upward trajectory, signaling cautious investor sentiment. The day's movements were influenced by easing volatility and anticipation of corporate earnings, while global market trends and regulatory changes also played a role in shaping the session's outcome.",
+		"news": [
+			{
+				"headline_reworded": "Markets struggle to maintain early advances, closing slightly up",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This highlights the session's volatility and the difficulty in sustaining upward momentum."
+			},
+			{
+				"headline_reworded": "Benchmark indices notch third consecutive day of gains amid reduced volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "It underscores the continuation of a bullish trend supported by easing market uncertainty."
+			},
+			{
+				"headline_reworded": "Midday surge fueled by sharpest drop in market volatility in four years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "This indicates a significant shift in market sentiment, driving a midday rally."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak to three days, focus shifts to quarterly earnings",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "It reflects the market's anticipation of corporate performance influencing stock movements."
+			},
+			{
+				"headline_reworded": "Investment tips: Paytm and Medanta highlighted as potential buys for strong returns",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-paytm-medanta-among-3-stocks-to-buy-on-thursday-for-solid-returns/slideshow/136990469.cms",
+				"timestamp": "2026-12-23T16:22:09+00:00",
+				"why_it_matters": "This provides actionable insights for investors seeking profitable opportunities."
+			},
+			{
+				"headline_reworded": "Sebi simplifies disclosure norms for foreign portfolio investors",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
+				"timestamp": "2026-12-23T15:22:34+00:00",
+				"why_it_matters": "It signals regulatory easing, potentially attracting more foreign investment."
+			},
+			{
+				"headline_reworded": "US markets fluctuate as tech giants dip and defensive stocks rise",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-subdued-after-inflation-data-ai-worries-linger/articleshow/136987580.cms",
+				"timestamp": "2026-12-23T14:37:42+00:00",
+				"why_it_matters": "This mirrors global market dynamics and their impact on investor strategies."
+			},
+			{
+				"headline_reworded": "Indian bonds gain traction as oil price drop spurs buying interest",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-climb-as-oil-slide-sparks-bargain-buying/articleshow/136985770.cms",
+				"timestamp": "2026-12-23T13:30:46+00:00",
+				"why_it_matters": "It highlights the interplay between commodity prices and bond market activity."
+			},
+			{
+				"headline_reworded": "US equities stabilize post-inflation data, reinforcing rate hike expectations",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-inflation-data-nvidia-news-23rd-december-2026/liveblog/136985721.cms",
+				"timestamp": "2026-12-23T13:21:49+00:00",
+				"why_it_matters": "This reflects the ongoing influence of economic indicators on market trends."
+			},
+			{
+				"headline_reworded": "Bosch leads four stocks hitting annual peaks, showing significant monthly gains",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/bosch-among-4-stocks-hitting-52-week-highs-stock-rallies-up-to-33-in-a-month/slideshow/136984236.cms",
+				"timestamp": "2026-12-23T12:29:14+00:00",
+				"why_it_matters": "It showcases strong performance in select stocks, drawing investor attention."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": -0.5231827437378825,
+			"value": 25526.0
+		},
+		"sensex_close": {
+			"delta_pct": -0.9229953862194336,
+			"value": 82815.05
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
