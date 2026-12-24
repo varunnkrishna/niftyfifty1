@@ -1,0 +1,104 @@
+{
+	"data_quality": "partial",
+	"date": "2026-12-24",
+	"eod_written": false,
+	"missing": [
+		"gift_nifty"
+	],
+	"premarket": {
+		"bias_intensity": null,
+		"bias_label": "Neutral",
+		"bias_score": 0,
+		"brent": {
+			"delta_pct": -2.2217285047767166,
+			"value": 88.02,
+			"vote": null
+		},
+		"conviction": "normal",
+		"dii_net_cash": {
+			"value": 160.5,
+			"vote": 0
+		},
+		"dxy": {
+			"delta_pct": 0.04045535798286966,
+			"value": 106.333,
+			"vote": 0
+		},
+		"fii_net_cash": {
+			"value": 14.33,
+			"vote": 0
+		},
+		"gift_nifty": {
+			"unavailable": true,
+			"vote": null
+		},
+		"india_vix": {
+			"delta": 0.1,
+			"value": 13.17,
+			"vote": null
+		},
+		"market_expectations": "Neutral opening expected with mixed global cues as US equities rally overnight but rupee weakness and bottom-third prior close weigh. Normal conviction suggests rangebound action, with crude's drop offsetting dollar pressure. Watch for continuation of the three-day domestic rally if volatility remains subdued, though early gains may face profit-taking given recent choppiness.",
+		"nasdaq_overnight": {
+			"delta_pct": 6.740145425080494,
+			"value": 25028.963,
+			"vote": 1
+		},
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday advances to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Shows fading momentum despite early strength, signaling cautious trader behavior."
+			},
+			{
+				"headline_reworded": "Benchmarks notch third consecutive gain as lower volatility aids bullish sentiment",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained uptrend with calmer markets could attract more participation."
+			},
+			{
+				"headline_reworded": "Midday surge as volatility plunges most sharply in four years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Sharp drop in fear gauge historically precedes sustained rallies."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak to third session with earnings guiding picks",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Highlights stock-specific opportunities amid broad market uptick."
+			},
+			{
+				"headline_reworded": "Regulator eases FPI norms, overhauls SME listings and tightens oversight",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+				"timestamp": "2026-12-24T07:04:03+00:00",
+				"why_it_matters": "Structural changes may impact foreign flows and small-cap trading dynamics."
+			}
+		],
+		"prev_close_in_range": {
+			"value": "bottom third",
+			"vote": -1
+		},
+		"sp500_overnight": {
+			"delta_pct": 5.798040745159214,
+			"value": 7378.44,
+			"vote": 1
+		},
+		"us10y_yield": {
+			"delta": 0.0,
+			"value": 5.02,
+			"vote": 0
+		},
+		"usdinr": {
+			"delta_pct": 0.7420762315659216,
+			"value": 92.98,
+			"vote": -1
+		}
+	},
+	"type": "trading-day"
+}
