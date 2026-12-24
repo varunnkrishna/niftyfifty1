@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-24",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": -1.4590922177575827,
+			"value": 62977.1
+		},
+		"conclusion": "Indian equities closed sharply lower despite early session strength, with both major benchmarks dropping nearly 2%. The financial sector slightly outperformed the broader decline. Market sentiment appeared fragile as early gains unraveled, though some reports noted reduced volatility earlier in the session. Global cues were mixed with US markets showing pre-holiday strength while domestic factors like foreign flows and currency pressures weighed on local assets.",
+		"news": [
+			{
+				"headline_reworded": "Markets relinquish early advances to close slightly up",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Highlighted the session's volatility as early gains were not sustained."
+			},
+			{
+				"headline_reworded": "Benchmarks notch third straight session of gains amid lower volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Showed continued bullish momentum supported by easing market uncertainty."
+			},
+			{
+				"headline_reworded": "Midday surge fueled by sharp drop in volatility index",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Reflected a significant intraday rally tied to declining fear gauge levels."
+			},
+			{
+				"headline_reworded": "Indices extend winning streak ahead of earnings season",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Set expectations for stock-specific movements based on upcoming results."
+			},
+			{
+				"headline_reworded": "Regulator considers expanding automated trade curbs for insider events",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-wider-automatic-trading-curbs-to-prevent-insider-trading/articleshow/137020097.cms",
+				"timestamp": "2026-12-24T15:08:14+00:00",
+				"why_it_matters": "Signaled potential regulatory changes affecting trading during sensitive periods."
+			},
+			{
+				"headline_reworded": "Wall Street advances on trade hopes and big tech strength",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-open-higher-as-us-china-trade-truce-brings-christmas-cheer/articleshow/137019335.cms",
+				"timestamp": "2026-12-24T14:50:57+00:00",
+				"why_it_matters": "Demonstrated global risk-on sentiment spilling into holiday-thinned trading."
+			},
+			{
+				"headline_reworded": "US equities climb amid trade optimism pre-holiday",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms",
+				"timestamp": "2026-12-24T13:40:23+00:00",
+				"why_it_matters": "Showed continued positive correlation with international market movements."
+			},
+			{
+				"headline_reworded": "Major investor shifts stance with substantial India portfolio sales",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/gqgs-big-india-u-turn-from-rs-37000-crore-bet-to-heavy-selling/videoshow/137016560.cms",
+				"timestamp": "2026-12-24T12:54:00+00:00",
+				"why_it_matters": "Highlighted significant foreign investor activity affecting market liquidity."
+			},
+			{
+				"headline_reworded": "Rupee suffers worst weekly drop in years on crude, outflows",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/oil-prices-corporate-flows-push-rupee-to-sharpest-weekly-fall-in-sixteen/articleshow/137016101.cms",
+				"timestamp": "2026-12-24T12:43:01+00:00",
+				"why_it_matters": "Pointed to currency pressures from commodity markets and capital movements."
+			},
+			{
+				"headline_reworded": "Bonds snap winning streak as oil prices surge",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-post-first-weekly-loss-in-three-on-oil-spike/articleshow/137015550.cms",
+				"timestamp": "2026-12-24T12:25:00+00:00",
+				"why_it_matters": "Showed fixed income reacting to inflationary pressures from energy markets."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": -1.7418393185779917,
+			"value": 25280.4
+		},
+		"sensex_close": {
+			"delta_pct": -1.808882736592447,
+			"value": 82141.19
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
