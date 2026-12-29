@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-29",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": 0.17652496852037805,
+			"value": 62849.75
+		},
+		"conclusion": "Markets ended lower after failing to sustain early gains, with the Nifty and Sensex both declining while Bank Nifty eked out modest gains. The session saw volatility as investors digested regulatory developments and global cues, with initial optimism from a three-day winning streak giving way to caution. Fixed-income markets faced pressure from international debt trends, while stock-specific moves anticipated upcoming earnings reports.",
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday gains to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This reflects the session's volatility despite a positive start."
+			},
+			{
+				"headline_reworded": "Benchmark indices extend winning streak to three sessions",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained gains signaled continued bullish sentiment earlier in the day."
+			},
+			{
+				"headline_reworded": "Sharp drop in volatility index fuels midday surge",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Declining VIX supported the rally before the late-session pullback."
+			},
+			{
+				"headline_reworded": "Indices rise for third straight day ahead of earnings season",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Investors positioned for upcoming quarterly results driving stock moves."
+			},
+			{
+				"headline_reworded": "Analysts recommend four stocks including Motilal Oswal for Wednesday",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
+				"timestamp": "2026-12-29T15:34:34+00:00",
+				"why_it_matters": "Brokerage picks influenced trading strategies despite future-dated context."
+			},
+			{
+				"headline_reworded": "Notable global market trades highlighted for 2026",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
+				"timestamp": "2026-12-29T15:05:00+00:00",
+				"why_it_matters": "Forward-looking piece had limited relevance to today's session."
+			},
+			{
+				"headline_reworded": "Brokerages select 15 stocks for 2027 portfolio",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
+				"timestamp": "2026-12-29T14:33:50+00:00",
+				"why_it_matters": "Long-term recommendations didn't impact immediate market action."
+			},
+			{
+				"headline_reworded": "Sebi imposes stricter ad rules for bond platforms",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
+				"timestamp": "2026-12-29T14:31:22+00:00",
+				"why_it_matters": "Regulatory change affected fixed-income marketing practices."
+			},
+			{
+				"headline_reworded": "Indian bond prices decline amid global debt pressures",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slide-as-us-debt-selloff-compounds-supply-pain/articleshow/137142594.cms",
+				"timestamp": "2026-12-29T13:45:47+00:00",
+				"why_it_matters": "US market selloff contributed to domestic fixed-income weakness."
+			},
+			{
+				"headline_reworded": "US equities dip on geopolitical and tech sector concerns",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-futures-meta-tesla-earnings-ai-stocks-nvidia-intel-amd-broadcom-chip-stocks-china-chip-export-curbs-cuba-us-strikes-geopolitical-tensions-treasury-yields-10-year-bond-yield-federal-reserve-interest-rates-fed-meeting-minutes-santa-claus-rally-wall-street-december-29-2026/liveblog/137141764.cms",
+				"timestamp": "2026-12-29T13:09:14+00:00",
+				"why_it_matters": "Global risk-off mood influenced late-day domestic trading."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": -0.7474906931812912,
+			"value": 25274.85
+		},
+		"sensex_close": {
+			"delta_pct": -1.1171345801044874,
+			"value": 81906.22
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
