@@ -1,0 +1,104 @@
+{
+	"data_quality": "partial",
+	"date": "2026-12-29",
+	"eod_written": false,
+	"missing": [
+		"gift_nifty"
+	],
+	"premarket": {
+		"bias_intensity": null,
+		"bias_label": "Neutral",
+		"bias_score": 1,
+		"brent": {
+			"delta_pct": -1.8863761720904666,
+			"value": 88.94,
+			"vote": null
+		},
+		"conviction": "normal",
+		"dii_net_cash": {
+			"value": -441.85,
+			"vote": 0
+		},
+		"dxy": {
+			"delta_pct": 0.03854470245369636,
+			"value": 106.411,
+			"vote": 0
+		},
+		"fii_net_cash": {
+			"value": 1297.94,
+			"vote": 1
+		},
+		"gift_nifty": {
+			"unavailable": true,
+			"vote": null
+		},
+		"india_vix": {
+			"delta": 0.16,
+			"value": 13.11,
+			"vote": null
+		},
+		"market_expectations": "The market is expected to remain neutral with a slight positive bias. Overnight gains in major indices suggest optimism, while mixed signals from key indicators like the US dollar and yield rates indicate caution. Volatility remains moderate, and cash flow data shows mixed investor sentiment.",
+		"nasdaq_overnight": {
+			"delta_pct": 0.8134383470386373,
+			"value": 25090.63,
+			"vote": 1
+		},
+		"news": [
+			{
+				"headline_reworded": "Markets edge higher but struggle to sustain gains",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This highlights the market's inability to maintain momentum despite positive movement."
+			},
+			{
+				"headline_reworded": "Sensex and Nifty continue upward trend for third consecutive day",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "This indicates a potential continuation of the bullish trend in the market."
+			},
+			{
+				"headline_reworded": "Market rallies as volatility cools, India VIX records sharpest decline in years",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "This suggests a more stable trading environment with reduced volatility."
+			},
+			{
+				"headline_reworded": "Sensex and Nifty extend gains for third day, focus shifts to Q4 results",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "This emphasizes the influence of corporate earnings on market direction."
+			},
+			{
+				"headline_reworded": "Motilal Oswal identifies top stocks across themes for long-term growth",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+				"timestamp": "2026-12-29T06:45:11+00:00",
+				"why_it_matters": "This provides insights into potential investment opportunities for future growth."
+			}
+		],
+		"prev_close_in_range": {
+			"value": "bottom third",
+			"vote": -1
+		},
+		"sp500_overnight": {
+			"delta_pct": 1.6112132994947541,
+			"value": 7418.97,
+			"vote": 1
+		},
+		"us10y_yield": {
+			"delta": 0.009999999999999787,
+			"value": 5.04,
+			"vote": 0
+		},
+		"usdinr": {
+			"delta_pct": 0.8859461575036877,
+			"value": 93.57,
+			"vote": -1
+		}
+	},
+	"type": "trading-day"
+}
