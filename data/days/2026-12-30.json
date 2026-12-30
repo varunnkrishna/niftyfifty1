@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-30",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": -0.5350806867702318,
+			"value": 62653.45
+		},
+		"conclusion": "Indian equities closed lower after failing to sustain early gains, with both major benchmarks declining over one percent. The banking index showed relative resilience with a smaller drop compared to the broader market. While some sessions saw temporary rallies, the overall trend reflected caution among investors. Sectoral performances remained mixed, with notable divergence between top gainers and laggards across indices.",
+		"news": [
+			{
+				"headline_reworded": "Markets surrender early advances to close with minor gains",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "Showed fading momentum despite an initially positive session."
+			},
+			{
+				"headline_reworded": "Benchmarks extend winning streak amid declining volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Highlighted sustained bullish sentiment as fear indicators eased."
+			},
+			{
+				"headline_reworded": "Midday surge follows sharp drop in market volatility gauge",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "Reflected improved risk appetite during the trading session."
+			},
+			{
+				"headline_reworded": "Indices notch third consecutive rise ahead of earnings reports",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Set expectations for company-specific moves post-results."
+			},
+			{
+				"headline_reworded": "Adani Ports outperforms as ITC and TCS weigh on Nifty",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/slideshow/137175528.cms",
+				"timestamp": "2026-12-30T15:13:20+00:00",
+				"why_it_matters": "Showed divergent performance among major index constituents."
+			},
+			{
+				"headline_reworded": "Wall Street treads water awaiting Fed policy clues",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms",
+				"timestamp": "2026-12-30T13:06:47+00:00",
+				"why_it_matters": "Indicated cautious global sentiment ahead of central bank insights."
+			},
+			{
+				"headline_reworded": "Sovereign bonds rally as crude prices pull back",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
+				"timestamp": "2026-12-30T12:28:01+00:00",
+				"why_it_matters": "Signaled improved debt market sentiment amid lower oil costs."
+			},
+			{
+				"headline_reworded": "Yes Bank stake sale nears completion in major banking deal",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
+				"timestamp": "2026-12-30T12:19:09+00:00",
+				"why_it_matters": "Marked significant M&A activity in the financial sector."
+			},
+			{
+				"headline_reworded": "Suzlon leads decliners as several stocks hit annual lows",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
+				"timestamp": "2026-12-30T11:18:16+00:00",
+				"why_it_matters": "Highlighted continued pressure on specific equities."
+			},
+			{
+				"headline_reworded": "Rupee hovers near monthly bottom amid dollar strength",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms",
+				"timestamp": "2026-12-30T10:26:48+00:00",
+				"why_it_matters": "Showed currency pressure from external factors."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": -1.752526835383525,
+			"value": 25078.65
+		},
+		"sensex_close": {
+			"delta_pct": -1.5942080866790977,
+			"value": 81642.69
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
