@@ -1,0 +1,104 @@
+{
+	"data_quality": "partial",
+	"date": "2026-12-30",
+	"eod_written": false,
+	"missing": [
+		"gift_nifty"
+	],
+	"premarket": {
+		"bias_intensity": "Mildly",
+		"bias_label": "Short",
+		"bias_score": -3,
+		"brent": {
+			"delta_pct": -5.306122448979593,
+			"value": 85.84,
+			"vote": null
+		},
+		"conviction": "normal",
+		"dii_net_cash": {
+			"value": -2094.09,
+			"vote": -1
+		},
+		"dxy": {
+			"delta_pct": 0.487919526182186,
+			"value": 106.889,
+			"vote": -1
+		},
+		"fii_net_cash": {
+			"value": 4731.02,
+			"vote": 1
+		},
+		"gift_nifty": {
+			"unavailable": true,
+			"vote": null
+		},
+		"india_vix": {
+			"delta": 0.25,
+			"value": 13.35,
+			"vote": null
+		},
+		"market_expectations": "Markets face a short bias today with mixed global cues - S&P futures are up while Nasdaq shows weakness, the dollar strengthens against the rupee, and foreign investors remain net buyers. Domestic institutional selling and the Nifty's previous close in the lower range add caution. Brent crude's sharp overnight drop may support oil-sensitive sectors, but elevated US yields and a firm DXY could cap upside. Expect stock-specific action with normal conviction amid these crosscurrents.",
+		"nasdaq_overnight": {
+			"delta_pct": -0.32356834955678765,
+			"value": 24936.332,
+			"vote": -1
+		},
+		"news": [
+			{
+				"headline_reworded": "Markets give up intraday gains to close slightly higher",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This indicates potential profit-taking or lack of strong buying conviction despite early strength."
+			},
+			{
+				"headline_reworded": "Benchmark indices extend winning streak to three sessions as volatility recedes",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained gains with lower volatility could signal improving market sentiment."
+			},
+			{
+				"headline_reworded": "Midday rally fueled by sharp decline in volatility index",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "The VIX's significant drop suggests reduced fear, potentially supporting further upside."
+			},
+			{
+				"headline_reworded": "Indices notch third straight gain as earnings season drives stock moves",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Continued momentum with focus on corporate results may lead to selective opportunities."
+			},
+			{
+				"headline_reworded": "Lower crude and Treasury yields lift Indian debt markets pre-holiday",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
+				"timestamp": "2026-12-30T09:00:08+00:00",
+				"why_it_matters": "Favorable macro conditions could support bond market performance ahead of year-end."
+			}
+		],
+		"prev_close_in_range": {
+			"value": "bottom third",
+			"vote": -1
+		},
+		"sp500_overnight": {
+			"delta_pct": 0.601973558882917,
+			"value": 7393.4,
+			"vote": 1
+		},
+		"us10y_yield": {
+			"delta": 0.0,
+			"value": 5.04,
+			"vote": 0
+		},
+		"usdinr": {
+			"delta_pct": 0.905771736906153,
+			"value": 93.69,
+			"vote": -1
+		}
+	},
+	"type": "trading-day"
+}
