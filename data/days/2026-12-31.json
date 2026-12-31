@@ -1,7 +1,94 @@
 {
 	"data_quality": "partial",
 	"date": "2026-12-31",
-	"eod_written": false,
+	"eod": {
+		"banknifty_close": {
+			"delta_pct": -0.02786727238948068,
+			"value": 62959.55
+		},
+		"conclusion": "Indian equities showed mixed results, with the Nifty edging up slightly while the Sensex dipped marginally. The market failed to sustain early gains but extended its winning streak to three sessions amid declining volatility. Attention turned to upcoming quarterly earnings for directional cues, while future-dated reports on US stocks, currencies, and Adani group shares held no immediate relevance to the day's trading.",
+		"news": [
+			{
+				"headline_reworded": "Markets relinquish early advances to close slightly up",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+				"timestamp": "2024-04-23T10:16:31+00:00",
+				"why_it_matters": "This reflects the session's struggle to maintain momentum despite initial gains."
+			},
+			{
+				"headline_reworded": "Benchmark indices extend winning streak to three sessions amid lower volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+				"timestamp": "2024-04-23T09:21:26+00:00",
+				"why_it_matters": "Sustained gains and reduced volatility signaled continued bullish sentiment."
+			},
+			{
+				"headline_reworded": "Midday surge fueled by sharp decline in market volatility",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/mid-day-mood-|-cooling-volatility-sparks-market-rally-india-vix-sees-steepest-fall4-years_17531481.html",
+				"timestamp": "2024-04-23T06:53:21+00:00",
+				"why_it_matters": "A significant drop in the India VIX index spurred a temporary rally."
+			},
+			{
+				"headline_reworded": "Indices notch third straight rise as earnings reports loom",
+				"source_name": "Moneycontrol",
+				"source_url": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-extend-gains-to-3rd-day-q4-results-to-guide-stock-specific-action_17530901.html",
+				"timestamp": "2024-04-23T04:15:50+00:00",
+				"why_it_matters": "Upcoming quarterly results were anticipated to drive individual stock movements."
+			},
+			{
+				"headline_reworded": "US equities projected as top performers through 2026",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms",
+				"timestamp": "2026-12-31T16:43:31+00:00",
+				"why_it_matters": "Irrelevant to today's session (future-dated speculative content)."
+			},
+			{
+				"headline_reworded": "Analysts warn dollar may defy bearish expectations in 2027",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms",
+				"timestamp": "2026-12-31T15:07:10+00:00",
+				"why_it_matters": "Irrelevant to today's session (future-dated currency speculation)."
+			},
+			{
+				"headline_reworded": "Adani group shares projected for major gains by 2026",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms",
+				"timestamp": "2026-12-31T13:22:16+00:00",
+				"why_it_matters": "Irrelevant to today's session (future-dated stock performance)."
+			},
+			{
+				"headline_reworded": "Indian bonds face toughest year since 2022 on dual pressures",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms",
+				"timestamp": "2026-12-31T13:08:02+00:00",
+				"why_it_matters": "Irrelevant to today's session (future-dated bond market analysis)."
+			},
+			{
+				"headline_reworded": "Wall Street declines amid AI worries and geopolitical strain",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-wall-street-nvidia-ai-stocks-semiconductor-stocks-copper-stocks-oil-prices-brent-crude-fed-rate-hikes-interest-rates-treasury-yields-us-iran-tensions-stock-market-today-31st-december-2026/liveblog/137201510.cms",
+				"timestamp": "2026-12-31T13:03:46+00:00",
+				"why_it_matters": "Irrelevant to today's session (future-dated US market report)."
+			},
+			{
+				"headline_reworded": "Smallcap funds dominate 2026 mutual fund returns",
+				"source_name": "ET Markets",
+				"source_url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-rule-2026-return-charts-check-top-5-performers/slideshow/137201362.cms",
+				"timestamp": "2026-12-31T12:58:34+00:00",
+				"why_it_matters": "Irrelevant to today's session (future-dated fund performance)."
+			}
+		],
+		"nifty_close": {
+			"delta_pct": 0.11669119159506969,
+			"value": 25309.9
+		},
+		"sensex_close": {
+			"delta_pct": -0.07782991316536526,
+			"value": 82115.24
+		}
+	},
+	"eod_written": true,
 	"missing": [
 		"gift_nifty"
 	],
